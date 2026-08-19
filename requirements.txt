@@ -1,0 +1,6 @@
+replicate
+numpy
+opencv-python
+Pillow
+boto3
+python-dotenv

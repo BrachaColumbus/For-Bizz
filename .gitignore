@@ -1,0 +1,11 @@
+.env
+venv/
+__pycache__/
+*.pyc
+alert_frames_tmp/
+alert_decisions/
+calibrations/
+osd_masks/
+known_camera_prefixes_cache.json
+seen_alert_batches.txt
+known_cameras_cache.json
